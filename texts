@@ -1,0 +1,269 @@
+ihuriro-ms/
+│
+├── index.php
+├── config/
+│   ├── database.php
+│   └── app.php
+│
+├── public/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── app.js
+│   └── images/
+    ├──dashboard.php
+    ├──login_process.php
+    ├──login.php
+│   └──logout.php
+├── app/
+│   ├── controllers/
+            AuthController.php
+│   │   ├── ProductController.php
+│   │   ├── SalesController.php
+│   │   ├── InventoryController.php
+│   │   ├── CustomerController.php
+│   │   └── SupplierController.php
+│   │
+│   ├── models/
+│   │   ├── Product.php
+│   │   ├── Sale.php
+│   │   ├── Inventory.php
+│   │   ├── Customer.php
+│   │   └── Supplier.php
+│   │
+│   ├── views/
+│   │   ├── layout/
+│   │   │   ├── header.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── dashboard.php
+│   │   ├── products.php
+│   │   ├── sales.php
+│   │   ├── inventory.php
+│   │   ├── customers.php
+│   │   └── suppliers.php
+│
+├── routes/
+│   └── web.php
+│
+├── database/
+│   ├── migrations.sql
+│   └── seeders.sql
+│
+├── logs/
+│   └── system.log
+│
+└── README.md
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+ihuriro-ms/
+│
+├── index.php
+│
+├── config/
+│   ├── database.php
+│   └── app.php
+│
+├── public/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── app.js
+│   ├── images/
+│   │
+│   ├── login.php
+│   ├── login_process.php
+│   ├── logout.php
+│   └── dashboard.php
+│
+├── app/
+│   ├── controllers/
+│   │   ├── AuthController.php
+│   │   ├── ProductController.php
+│   │   ├── SalesController.php
+│   │   ├── InventoryController.php
+│   │   ├── CustomerController.php
+│   │   └── SupplierController.php
+│   │
+│   ├── models/
+│   │   ├── User.php
+│   │   ├── Product.php
+│   │   ├── Sale.php
+│   │   ├── Inventory.php
+│   │   ├── Customer.php
+│   │   └── Supplier.php
+│   │
+│   ├── views/
+│   │   ├── layout/
+│   │   │   ├── header.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── dashboard.php
+│   │   ├── products.php
+│   │   ├── sales.php
+│   │   ├── inventory.php
+│   │   ├── customers.php
+│   │   └── suppliers.php
+│
+├── routes/
+│   └── web.php
+│
+├── database/
+│   ├── migrations.sql
+│   └── seeders.sql
+│
+├── logs/
+│   └── system.log
+│
+└── README.md
+
+
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+
+🏪 IHURIRO MS — FEATURE BUILD SEQUENCE (MVP → COMPLETE SYSTEM)
+🟢 PHASE 1: SYSTEM FOUNDATION (START HERE)
+1. Project Setup
+Folder structure (MVC)
+config/database.php
+basic routing system
+base layout (header/footer)
+
+👉 Goal: system runs in browser
+
+2. Authentication (Simple MVP)
+Login page
+User table
+Session system
+Logout
+
+👉 Goal: system security exists
+
+3. Dashboard (Home Screen)
+Total products
+Total sales today
+Low stock items
+Quick navigation buttons
+
+👉 Goal: first real business overview
+
+📦 PHASE 2: INVENTORY CORE (HEART OF SYSTEM)
+4. Products Module (MOST IMPORTANT)
+Add product
+View products list
+Edit product
+Delete product
+
+👉 Goal: system knows what shop has
+
+5. Stock Control (Inventory Logic)
+Increase stock (purchase IN)
+Decrease stock (sale OUT)
+Stock quantity tracking
+
+👉 Goal: real stock management starts
+
+6. Inventory Movements Log
+Record every stock IN / OUT
+Reason tracking
+History view
+
+👉 Goal: transparency of stock changes
+
+💰 PHASE 3: SALES SYSTEM (BUSINESS ENGINE)
+7. Sales Module (CORE REVENUE)
+Create sale
+Select product
+Enter quantity
+Auto calculate total
+Reduce stock automatically
+
+👉 Goal: shop starts operating digitally
+
+8. Sales History
+View all sales
+Filter by date
+View daily revenue
+
+👉 Goal: track business performance
+
+👥 PHASE 4: PEOPLE SYSTEM
+9. Customers Module
+Add customer
+View customer list
+Purchase history (basic)
+
+👉 Goal: know who buys what
+
+10. Suppliers Module
+Add supplier
+Contact info
+Reliability score
+Products they supply
+
+👉 Goal: smarter purchasing decisions
+
+📊 PHASE 5: BUSINESS INTELLIGENCE (ANALYTICS)
+11. Reports Module (VERY IMPORTANT)
+Daily sales report
+Weekly sales report
+Monthly revenue
+Top selling products
+Low stock alert
+
+👉 Goal: decision-making system
+
+12. Profit Calculation
+Revenue
+Cost of goods sold
+Profit estimation
+
+👉 Goal: know if business is growing or not
+
+⚠️ PHASE 6: CONTROL & SAFETY
+13. Low Stock Alerts
+Warning when stock is low
+Highlight products needing restock
+
+👉 Goal: avoid running out of stock
+
+14. Data Validation Rules
+Prevent negative stock
+Prevent wrong sales entries
+Data consistency
+
+👉 Goal: system reliability
+
+📱 PHASE 7: MOBILE OPTIMIZATION
+15. Mobile UI Optimization
+Big buttons
+Simple layout
+Fast navigation
+Blue #1565C0 theme fully applied
+
+👉 Goal: real shop usability
+
+🚀 PHASE 8: FINAL MVP COMPLETION
+16. System Polish
+UI cleanup
+Performance improvements
+Bug fixing
+17. Deployment Ready Version
+Hosting setup
+Backup system
+Final demo version
+🧠 FINAL PHASE: INTELLIGENCE LAYER (OPTIONAL ADVANCED)
+18. Advanced Insights
+Best supplier analysis
+Customer behavior tracking
+Product demand prediction
+
+👉 This is where system becomes “smart”
+
+🔥 FULL FLOW (HOW EVERYTHING CONNECTS)
+Products → Stock → Sales → Reports → Decisions
+     ↓         ↓        ↓
+Suppliers → Purchases → Inventory Log
+     ↓
+Customers → Purchase History
